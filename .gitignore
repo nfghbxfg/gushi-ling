@@ -1,0 +1,7 @@
+build/
+*.class
+*.apk.tmp
+.DS_Store
+.idea/
+*.iml
+dist/
